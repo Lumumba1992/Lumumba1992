@@ -1,4 +1,4 @@
-# 👋 Victor Wandera Lumumba | Founder, Beyond Data Analytics
+# 👋 Victor Wandera Lumumba | Founder, Beyond Digital Academy
 
 > **Building Explainable AI for Public Health & Climate Resilience in Kenya** 🇰🇪🌍
 
